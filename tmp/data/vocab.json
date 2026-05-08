@@ -1,0 +1,27 @@
+{
+  "mode": "word",
+  "stoi": {
+    "<pad>": 0,
+    "<bos>": 1,
+    "<eos>": 2,
+    "<unk>": 3,
+    "<image>": 4,
+    "blue": 5,
+    "green": 6,
+    "red": 7,
+    "square": 8,
+    "yellow": 9
+  },
+  "itos": [
+    "<pad>",
+    "<bos>",
+    "<eos>",
+    "<unk>",
+    "<image>",
+    "blue",
+    "green",
+    "red",
+    "square",
+    "yellow"
+  ]
+}
